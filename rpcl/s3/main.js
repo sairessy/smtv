@@ -1,7 +1,7 @@
 const questions = [
     {
         id: '',
-        pts: 8,
+        pts: 4,
         question: `Resolva usando o método analítico:`,
         ls: [
             `\\(\\log_{\\sqrt{${2 + rndInt(5)}}}^{\\sqrt{${rndInt(4) + 2}}x-${rndInt(3) + 2}-x}=2\\)`,
@@ -12,7 +12,7 @@ const questions = [
     },
     {
         id: '',
-        pts: 12,
+        pts: 4,
         question: `Resolva usando o método gráfico:`,
         ls: [
             `\\(\\log_{3}^{2x+1}=${rndInt(2)}\\)`,
@@ -22,13 +22,13 @@ const questions = [
     },
     {
         id: '',
-        pts: 12,
+        pts: 6,
         question: `Resolva os exercícios 1.1 e 1.2 como inequações usando o método analítico, considere as desigualdades \\(\\${symb()}\\) e \\(\\${symb()}\\), respectivamente`,
         img: ``
     },
      {
         id: '',
-        pts: 12,
+        pts: 6,
         question: `Resolva os exercícios 2.1 e 2.2 como inequações usando o método gráfico, considere as desigualdades \\(\\${symb()}\\)  e \\(\\${symb()}\\) , respectivamente`,
         img: ``
     },
