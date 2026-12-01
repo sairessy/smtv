@@ -1,7 +1,7 @@
 const questions = [
     {
         id: '',
-        pts: 9,
+        pts: 12,
         question: `Uma StartUp começa seu primeiro ano de actividade com ${rndInt(2000)} clientes e cresce a uma taxa anual de ${12+rndInt(12)}%.`,
         ls: [
             `Quantos clientes estima-se para os próximos ${2 + rndInt(5)} anos?`,
@@ -13,9 +13,8 @@ const questions = [
     },
     {
         id: '',
-        pts: 11,
-        question: `Estude a complexidade de dois algoritmos que a cada iteração reduzem seus 
-        números possíveis de instruções no pior caso segundo as sequências \\(8, 16, 32, ...\\) e \\(2^1, 2^4, 2^9, ...\\) respectivamente. Qual dos algoritmos é mais eficiente?`,
+        pts: 8,
+        question: `Suponha que o número de peças produzidas diariamente por cada funcionaário numa empresa seja dado por \\(x(t)=\\log_{2}^{t}+\\log_{2}^{2t-1}\\), ao fim de quanto tempo a cada funcionário passará a produzir 7 peças diariamente?`,
         img: ``
     },
 ];
